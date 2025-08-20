@@ -1,0 +1,17 @@
+data/
+imgdata/
+.venv/
+dataset/
+model/
+bing_image_downloader/
+__pycache__/
+*.pyc/
+*.pyo/
+*.pyd/
+*.db/
+*.sqlite3/
+*.log/
+*.csv/
+*.tsv/
+*.json/
+runs/
